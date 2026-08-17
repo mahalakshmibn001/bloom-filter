@@ -19,7 +19,6 @@ import json
 import logging
 import traceback
 from difflib import SequenceMatcher
-
 # Configure logging
 logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)

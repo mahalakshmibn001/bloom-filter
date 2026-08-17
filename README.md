@@ -51,8 +51,8 @@ A modern, interactive web app for DNA sequence analysis, comparison, and visuali
 
 ### Clone the Repository
 ```bash
-git clone <your-repository-url>
-cd BLoomsFilter
+git clone https://github.com/mahalakshmibn001/bloom-filter.git
+cd bloom-filter
 ```
 
 ### Install Dependencies
